@@ -1,0 +1,6 @@
+{
+  "name": "StitchPOS - Textile & Apparel Billing",
+  "description": "Professional retail POS, billing, inventory, GST invoice, and WhatsApp dispatch system tailored for textile and clothing shops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
